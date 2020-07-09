@@ -38,9 +38,11 @@ As can be seen above, a 'Friendship' is a 2 way relationship: a user can have a 
 
 After understanding this key point, we realised that our friendship table would require 6 respective columns: friendship_id, user_id , friend_id, confirmed (for later implementation of accepting & declining requests) along with the standard timestamp columns. Of importance was that user_id and friend_id would both be foreign keys from the users table - since for user to be friends with another user **they must both exist as users.**
 
-The team finished Tuesday actively playing around with code found and applying it to our own models. Importantly we found that when writing code and explaining concepts actively to eachother, the concepts were understood far quciker. 
+The team finished Tuesday actively playing around with code found and applying it to our own models. Importantly we found that when writing code and explaining concepts actively to eachother, the concepts were understood far quicker. 
 
 ### Wednesday 
+
+
 
 
 
