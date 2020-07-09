@@ -1,4 +1,4 @@
-**On Monday of week 2 we were set the following challenge from the 'customer': **
+**On Monday of week 2 we were set the following challenge from the 'customer':**
 
 Due to a shift in the product market-fit that we are trying to achieve, we need to implement a new feature. Please prioritise this above all other features, including anything you have started working on.
 The new feature to prioritise working on is:
