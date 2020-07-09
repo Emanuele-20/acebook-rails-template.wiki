@@ -38,3 +38,5 @@ I would like to be able to see my friends friends list.
 As always we try to translate our thinking and vision in a Diagram:
 
 ![](https://github.com/Emanuele-20/acebook-rails-template/blob/master/images/Screenshot%202020-07-09%20at%2017.42.41.png)
+
+During the last intense week of our project we figured out 
