@@ -18,4 +18,19 @@ see the list of another user’s marked friends When a user has been marked as a
 
 ## Approach
 
+### Monday
+
+Due to the priority of the new feature at hand, all work on alternative branches was halted immediately. Both pairing teams gathered together to discuss a plan for implementation of this new feature along with a timescale for its completion. It was decided that this feature should fully functional by close of play Wednesday(6pm). 
+
+### Tuesday
+
+At Tuesdays morning standup all members of the team admitted they were a little stumped on the technical aspects of this task. Was an entire new database required? How many? And with what foreign keys? It was decided that all members would conduct 1hr - 1.5hrs  of solo research to start the day off - with any interesting articles / blogs found quickly shared on our slack channel.
+
+The following detailed blog post was found: 
+
+[Friends & Friendships in Rails](https://medium.com/@elizabethprendergast/using-custom-relation-queries-to-establish-friends-and-friendships-in-rails-and-activerecord-6c6e5825433a)
+
+This 
+
+
 
