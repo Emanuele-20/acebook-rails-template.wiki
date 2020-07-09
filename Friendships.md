@@ -7,7 +7,7 @@ The new feature to prioritise working on is:
 
 DESCRIPTION
 
-* Users want to be able to indicate that they are friends with other users of AceBook.
+* Users want to be able to indicate that they are friends with other users of JjerBook.
 
 ACCEPTANCE CRITERIA
 
@@ -16,6 +16,6 @@ A signed in user can:
 * indicate that they are friends with another user
 see the list of another user’s marked friends When a user has been marked as a friend by another user, the other user is added to their friends list.
 
-## 
+## Approach
 
 
