@@ -1,4 +1,4 @@
-On Monday of week 2 we were set the following challenge from the 'customer': 
+**On Monday of week 2 we were set the following challenge from the 'customer': **
 
 Due to a shift in the product market-fit that we are trying to achieve, we need to implement a new feature. Please prioritise this above all other features, including anything you have started working on.
 The new feature to prioritise working on is:
@@ -30,7 +30,17 @@ The following detailed blog post was found:
 
 [Friends & Friendships in Rails](https://medium.com/@elizabethprendergast/using-custom-relation-queries-to-establish-friends-and-friendships-in-rails-and-activerecord-6c6e5825433a)
 
-This 
+Following this we dropped onto our Miro board to begin drawing up some diagrams on the logic and relationship between our Friendship Database and the Users database. 
+
+**IMAGE OF FRIENDSHIP TABLE PLUS COLUMNS HERE HIGHLIGHTING FOREIGN KEYS, & diagram of users in middle from MIra**
+
+As can be seen above, a 'Friendship' is a 2 way relationship: a user can have a relationship with a friend & the friend must have a relationship with the user, however **the friend is really just another user.**
+
+After understanding this key point, we realised that our friendship table would require 6 respective columns: friendship_id, user_id , friend_id, confirmed (for later implementation of accepting & declining requests) along with the standard timestamp columns. Of importance was that user_id and friend_id would both be foreign keys from the users table - since for user to be friends with another user they must both exist as users.
+
+
+
+
 
 
 
